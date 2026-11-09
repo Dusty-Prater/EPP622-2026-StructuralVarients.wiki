@@ -6,3 +6,53 @@
 
 # Set Up 
 ## Directories and Files
+
+Let's go ahead and make some basic structure to our analysis. We will be adding more structure as we work through the analysis, but the following code will be a good starting place.
+
+```bash
+mkdir test_3/
+cd test_3/
+mkdir analysis/ raw_data/
+```
+Now, let's get our data into our raw_data/ folder. I want to keep the reference files separate from my raw reads.
+
+```bash
+cd raw_data/
+mkdir reference_files/ raw_reads/
+```
+For our long reads, we will be working in the `raw_reads/` folder. After `cd`-ing in there, I made a quick bash script that linked our data from the master folder using `nano link_data.sh`. I made this script in a step wise manner, starting with just the `echo` line. 
+
+```bash
+for filename in /lustre/isaac24/proj/UTK0505/module3_data/CherBrave*
+do
+echo $filename
+ln -s $filename .
+done
+```
+And we are going to do something very similar for our reference genome, while working in the `reference_files/` folder. I went ahead and copied over our shell script using `cp ../raw_reads/link_data.sh ./` and edited our file path. 
+
+```bash
+for filename in /lustre/isaac24/proj/UTK0505/module3_data/reference_genome/*
+do 
+echo $filename
+ln -s $filename .
+done
+```
+And we can see that this worked by backing up to the `raw_data/` and then running the `tree` command. 
+
+```bash
+.
+├── raw_reads
+│   ├── CherBrave3.fq.gz -> /lustre/isaac24/proj/UTK0505/module3_data/CherBrave3.fq.gz
+│   └── link_data.sh
+└── reference_files
+    ├── AppSpring_1.0.0_Hap1.Chr.fasta -> /lustre/isaac24/proj/UTK0505/module3_data/reference_genome/AppSpring_1.0.0_Hap1.Chr.fasta
+    ├── AppSpring_1.0.0_Hap1.Chr.fasta.fai -> /lustre/isaac24/proj/UTK0505/module3_data/reference_genome/AppSpring_1.0.0_Hap1.Chr.fasta.fai
+    ├── AppSpring_1.0.0_Hap1.Chr.genes.gff3 -> /lustre/isaac24/proj/UTK0505/module3_data/reference_genome/AppSpring_1.0.0_Hap1.Chr.genes.gff3
+    ├── AppSpring_1.0.0_Hap1.Chr.mmi -> /lustre/isaac24/proj/UTK0505/module3_data/reference_genome/AppSpring_1.0.0_Hap1.Chr.mmi
+    ├── AppSpring_1.0.0_Hap1.Chr.repeats.gff3 -> /lustre/isaac24/proj/UTK0505/module3_data/reference_genome/AppSpring_1.0.0_Hap1.Chr.repeats.gff3
+    └── link_data.sh
+```
+
+
+
