@@ -1,7 +1,7 @@
 # Lab Notebook Information
 * Dusty Prater
 * Server: Isaac 
-* Repository URL: 
+* Repository URL: https://github.com/Dusty-Prater/EPP622-2026-StructuralVarients/wiki
 * Working Directory: /lustre/isaac24/proj/UTK0505/dprater6/test_3
 
 # Set Up 
