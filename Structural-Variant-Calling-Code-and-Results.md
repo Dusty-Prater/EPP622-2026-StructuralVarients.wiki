@@ -60,3 +60,27 @@ Now, let's make our `analysis/` folders. We will just be mapping our reads to th
 mkdir 01_minimap2 02_cutesv
 ```
 
+## Conda Environments
+
+We will be using the following softwares in our conda environment. 
+
+```bash
+conda create -n svs minimap2 cutesv samtools
+conda activate svs
+```
+# Analysis 
+
+## Minimap2
+
+## cuteSV 
+
+# Results 
+
+## File Paths for Stats Files
+
+Stats from bam file: ``
+Stats from vcf file: ``
+
+## Table of Output Comparisons
+
+
