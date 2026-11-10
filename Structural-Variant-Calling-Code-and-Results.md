@@ -78,8 +78,8 @@ conda activate svs
 
 ## File Paths for Stats Files
 
-Stats from bam file: ``
-Stats from vcf file: ``
+Stats from bam file: `path/`
+Stats from vcf file: `path/`
 
 ## Table of Output Comparisons
 
