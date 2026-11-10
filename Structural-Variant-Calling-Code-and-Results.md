@@ -54,5 +54,9 @@ And we can see that this worked by backing up to the `raw_data/` and then runnin
     └── link_data.sh
 ```
 
+Now, let's make our `analysis/` folders. We will just be mapping our reads to the reference genome, then looking for structural variants. Normally we would do trimming, but these reads have already been trimmed. 
 
+```bash
+mkdir 01_minimap2 02_cutesv
+```
 
