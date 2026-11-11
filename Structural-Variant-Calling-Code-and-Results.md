@@ -116,8 +116,18 @@ do
 done
 ```
 
+Once that runs (it took me about 4 hrs), we get the following files. 
+
+```bash
+CherBrave3.fq.gz.bam      CherBrave3.fq.gz.coverage.txt  minimap2_full_genome.sh
+CherBrave3.fq.gz.bam.bai  CherBrave3.fq.gz.stats.txt     slurm-6572681.out
+``` 
+
 
 ## cuteSV 
+Now that we have a bam file of our mapped reads, we can run cuteSV to find our structural variants. 
+
+Now we want to get some stats using SURVIVOR. 
 
 # Results 
 
