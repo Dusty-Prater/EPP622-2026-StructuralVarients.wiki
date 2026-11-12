@@ -170,7 +170,7 @@ do
 done
 ```
 
-Now we want to get some stats using SURVIVOR. 
+Now we want to get some stats using SURVIVOR. I ran the following command `SURVIVOR stats CherBrave3.fq.gz.vcf -1 -1 -1 CherBrave3.vcf.stats.txt`. 
 
 # Results 
 
