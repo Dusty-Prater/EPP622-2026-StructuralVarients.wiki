@@ -125,7 +125,50 @@ CherBrave3.fq.gz.bam.bai  CherBrave3.fq.gz.stats.txt     slurm-6572681.out
 
 
 ## cuteSV 
-Now that we have a bam file of our mapped reads, we can run cuteSV to find our structural variants. 
+Now that we have a bam file of our mapped reads, we can run cuteSV to find our structural variants. Let's create a slurm script with `nano cute_sv_full_genome.sh`. Here is what I ran. 
+
+```bash
+#!/bin/bash
+#SBATCH --job-name cutesv
+#SBATCH --nodes=1
+#SBATCH --cpus-per-task=8
+#SBATCH --mem=4G
+#SBATCH -A ISAAC-UTK0505
+#SBATCH --partition=campus
+#SBATCH --qos=campus
+#SBATCH --time=12:00:00
+#SBATCH --mail-type=BEGIN,END,FAIL
+#SBATCH --mail-user=dprater6@utk.edu
+
+# Activate the conda environment
+eval "$(conda shell.bash hook)"
+conda activate svs
+
+# Run cutesv on two sequence sets
+for BAM in /lustre/isaac24/proj/UTK0505/dprater6/test_3/analysis/01_minimap2/*bam
+do
+ # The */ matches any text ending with a forward slash.
+  SAMPLE="${BAM##*/}"
+  # second, remove .bam from the file name
+  SAMPLE="${SAMPLE%.bam}"
+
+  # We need a working directory, separate for each sample, for cutesv
+  mkdir -p ${SAMPLE}_workdir
+
+  cuteSV \
+  $BAM \
+  /lustre/isaac24/proj/UTK0505/dprater6/test_3/raw_data/reference_files/AppSpring_1.0.0_Hap1.Chr.fasta \
+  $SAMPLE.vcf \
+  ${SAMPLE}_workdir \
+  --max_cluster_bias_INS 1000 \
+  --diff_ratio_merging_INS 0.9 \
+  --max_cluster_bias_DEL 1000 \
+  --diff_ratio_merging_DEL 0.5 \
+  --genotype \
+  --threads 8
+
+done
+```
 
 Now we want to get some stats using SURVIVOR. 
 
