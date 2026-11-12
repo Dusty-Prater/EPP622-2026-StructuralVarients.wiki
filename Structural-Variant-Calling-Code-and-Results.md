@@ -176,7 +176,7 @@ Now we want to get some stats using SURVIVOR.
 
 ## File Paths for Stats Files
 
-Stats from bam file: `path/`
+Stats from bam file: `/lustre/isaac24/proj/UTK0505/dprater6/test_3/analysis/01_minimap2/CherBrave3.fq.gz.stats.txt`
 Stats from vcf file: `path/`
 
 ## Table of Output Comparisons
