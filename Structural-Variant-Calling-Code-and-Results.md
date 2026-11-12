@@ -181,4 +181,7 @@ Stats from vcf file: `path/`
 
 ## Table of Output Comparisons
 
-
+Processing: 77886
+Parsing done:
+Tot     DEL     DUP     INS     INV     TRA
+77886   41156   174     33394   334     2828
