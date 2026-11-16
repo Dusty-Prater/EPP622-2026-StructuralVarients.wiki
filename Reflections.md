@@ -1,5 +1,35 @@
 Compare your minimap2 mapping stats from the lab (chromosome 9 only) against the whole-genome run. Which stats are red flags now that you have something to compare them to? Cite the actual numbers.
 
+* Reads Mapped
+     * Chromosome 9: 1,947,086
+     * Whole Genome: 2,170,659
+* Reads Unmapped
+     * Chromosome 9: 225,603
+     * Whole Genome: 2030
+* Reads Mapped but MQ=0
+     * Chromosome 9: 10,973
+     * Whole Genome: 2,101
+* Non-primary Alignments
+     * Chromosome 9: 6,204,293
+     * Whole Genome: 1,255,712
+* Supplementary Alignments
+     * Chromosome 9: 4,331,364
+     * Whole Genome: 1,255,712
+* Bases Mapped (cigar)
+     * Chromosome 9: 17,978,443,922
+     * Whole Genome: 32,050,847,037
+* Mismatches
+     * Chromosome 9: 2,221,073,767
+     * Whole Genome: 1,577,390,090
+
+* Error Rate = (Mismatches/Bases Mapped (cigar))
+     * Chromosome 9: 1.235409e-01
+     * Whole Genome: 4.921524e-02
+
+
+
+
+
 How many SV calls on chromosome 9 did we get in lab, and how many do you get on chromosome 9 when you map to the whole genome? Break the comparison down by SV type. How do you interpret the change?
 * SV's on Chromosome 9 from lab: 20,265 
 * SV- Deletions: 10,585
