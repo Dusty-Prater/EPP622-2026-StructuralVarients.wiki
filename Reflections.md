@@ -45,8 +45,7 @@
 
 <img width="329" height="196" alt="image" src="https://github.com/user-attachments/assets/e1a15010-3f93-4eac-982b-84329bae6205" width="400" align="left" />
 
-The goal of this pipeline is to take our raw sequence files (4 sets of simulated, Illumina reads from the *Saccharomyces cerevisiae* genome- treated as a [diploid](https://en.wikipedia.org/wiki/Saccharomyces_cerevisiae#Life_cycle)) and end up with a VCF file (a raw, gently, and stringently filtered versions). We are using the pipeline illustrated to the left. Once we have our VCF files, we will use a python script to compare our results to the simulated truth. We know that our samples vary in quality: one sample has adapter and polyG issues, one sample has low quality, one sample has low coverage, and one is problem free.
-
+When I first read this question, I immediately thought of *Dryopteris "semicristata"*. In North America, the fern genus *Dryopteris* forms a hybrid complex (often dubbed "Dryopteris Hell"). The image on the left shows some of the complex with a focus on *Dryopteris "semicristata"*. This is a presumed extinct diploid parental lineage for the tetraploids *D. carthusiana* and *D. cristata* (fun fact, all Dryopteris species in North America with a `C*` specific epithet  are polyploids, with *clintoniana* being a hexaploid and the rest being tetraploid). 
 
 
 <br clear="all">
