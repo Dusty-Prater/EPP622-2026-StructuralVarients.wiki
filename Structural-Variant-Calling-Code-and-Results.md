@@ -4,6 +4,10 @@
 * Repository URL: https://github.com/Dusty-Prater/EPP622-2026-StructuralVarients/wiki
 * Working Directory: /lustre/isaac24/proj/UTK0505/dprater6/test_3
 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/78f06b2f-e9b5-4548-8141-43ff067f0b34" />
+
+
+
 # Set Up 
 ## Directories and Files
 
