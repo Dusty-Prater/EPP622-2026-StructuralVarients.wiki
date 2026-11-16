@@ -181,7 +181,7 @@ Stats from vcf file: `/lustre/isaac24/proj/UTK0505/dprater6/test_3/analysis/02_c
 
 ## Table of Output Comparisons
 
-Processing: 77886
-Parsing done:
-Tot     DEL     DUP     INS     INV     TRA
-77886   41156   174     33394   334     2828
+| Analysis | Total | DEL | DUP | INS | INV | TRA |
+|---|---|---|---|---|---|---|
+| Chromosome 9 Only | 30,095 | 15,608 | 529 | 13,754 | 204 | 0 |
+| Full Genome | 77,886 | 41,156 | 174 | 33,394 | 334 | 2,828 |
