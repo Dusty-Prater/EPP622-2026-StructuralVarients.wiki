@@ -31,10 +31,11 @@ Compare your minimap2 mapping stats from the lab (chromosome 9 only) against the
 
 
 How many SV calls on chromosome 9 did we get in lab, and how many do you get on chromosome 9 when you map to the whole genome? Break the comparison down by SV type. How do you interpret the change?
-* SV's on Chromosome 9 from lab: 20,265 
-* SV- Deletions: 10,585
-* SV- Insertions: 9,438
-* SV- Duplications: 186
-* SV- Inversions: 56
+
+| Analysis | Total | DEL | DUP | INS | INV | TRA |
+|---|---|---|---|---|---|---|
+| Chromosome 9 Only | 30,095 | 15,608 | 529 | 13,754 | 204 | 0 |
+| Full Genome | 77,886 | 41,156 | 174 | 33,394 | 334 | 2,828 |
+
 
 This result is surprising. We normally map long reads to a complete reference, but can you think of a situation where you would only have a partial reference? Would this level of mismapping lead you to an incorrect conclusion in that situation? There is no single right answer — give a well-reasoned perspective.
