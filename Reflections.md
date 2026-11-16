@@ -39,3 +39,14 @@
 
 
 > This result is surprising. We normally map long reads to a complete reference, but can you think of a situation where you would only have a partial reference? Would this level of mismapping lead you to an incorrect conclusion in that situation? There is no single right answer — give a well-reasoned perspective.
+
+
+<img width="317" height="206" alt="image" src="https://github.com/user-attachments/assets/887c8e40-9106-433d-be90-27856316c42f" alt="Description of the meme" width="400" align="left">
+
+The goal of this pipeline is to take our raw sequence files (4 sets of simulated, Illumina reads from the *Saccharomyces cerevisiae* genome- treated as a [diploid](https://en.wikipedia.org/wiki/Saccharomyces_cerevisiae#Life_cycle)) and end up with a VCF file (a raw, gently, and stringently filtered versions). We are using the pipeline illustrated to the left. Once we have our VCF files, we will use a python script to compare our results to the simulated truth. We know that our samples vary in quality: one sample has adapter and polyG issues, one sample has low quality, one sample has low coverage, and one is problem free.
+
+
+
+<br clear="all">
+
+
