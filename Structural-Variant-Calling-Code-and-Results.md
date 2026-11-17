@@ -189,7 +189,7 @@ Stats from vcf file: `/lustre/isaac24/proj/UTK0505/dprater6/test_3/analysis/02_c
 
 ## Table of Output Comparisons
 
-| Analysis | Total | DEL | DUP | INS | INV | TRA |
+| **Mapping** | **Total** | **Deletions** | **Duplications** | **Insertions** | **Inversions** | **Translocations** |
 |---|---|---|---|---|---|---|
-| Chromosome 9 Only | 30,095 | 15,608 | 529 | 13,754 | 204 | 0 |
-| Full Genome | 77,886 | 41,156 | 174 | 33,394 | 334 | 2,828 |
+| Chromosome 9 Mapping| 30,095 | 15,608 | 529 | 13,754 | 204 | 0 |
+| Full Genome Mapping | 77,886 | 41,156 | 174 | 33,394 | 334 | 2,828 |
