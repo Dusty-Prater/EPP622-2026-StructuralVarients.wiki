@@ -2,13 +2,11 @@
 * Dusty Prater
 * Server: Isaac 
 * Repository URL: https://github.com/Dusty-Prater/EPP622-2026-StructuralVarients/wiki
-* Working Directory: /lustre/isaac24/proj/UTK0505/dprater6/test_3
+* Working Directory: `/lustre/isaac24/proj/UTK0505/dprater6/test_3`
 
 <img width="384" height="216" alt="image" src="https://github.com/user-attachments/assets/78f06b2f-e9b5-4548-8141-43ff067f0b34" width="400" align="left" />
 
-When I first read this question, I immediately thought of *Dryopteris "semicristata"*. In North America, the fern genus *Dryopteris* forms a hybrid complex (often dubbed "Dryopteris Hell"). The image on the left shows some of the complex with a focus on *Dryopteris "semicristata"*. This is a presumed extinct diploid parental lineage for the tetraploids *D. carthusiana* and *D. cristata* (fun fact, all *Dryopteris* species in North America with a `C*` specific epithet  are polyploids, with *clintoniana* being a hexaploid and the rest being tetraploid). I could imagine a scenario where someone wants to study either *D. carthusiana* and *D. cristata* and using a genome from the surviving diploid parental linage to map against (since big, tetraploid genomes are an issue to work with). The formation of hybrid complexes is relatively common in ferns of temperate regions (although more people are now looking at hybrid complexes in the tropics), with at least 13 other complexes across fern and lycophyte lineages. 
-
-I could also imagine a similar, but more generalized, scenario if you have the reference genome for one species but from one biological sex of the species (e.g. you have long reads from a black bear male but your reference genome was made on a female black bear genome). 
+Notey Notes
 
 <br clear="all">
 
