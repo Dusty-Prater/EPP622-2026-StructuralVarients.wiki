@@ -189,7 +189,31 @@ Stats from vcf file: `/lustre/isaac24/proj/UTK0505/dprater6/test_3/analysis/02_c
 
 ## Table of Output Comparisons
 
+### Total SV Counts by Mapping Type
 | **Mapping** | **Total** | **Deletions** | **Duplications** | **Insertions** | **Inversions** | **Translocations** |
 |---|---|---|---|---|---|---|
 | Chromosome 9 Mapping| 30,095 | 15,608 | 529 | 13,754 | 204 | 0 |
 | Full Genome Mapping | 77,886 | 41,156 | 174 | 33,394 | 334 | 2,828 |
+
+### Total SV Counts for Whole Genome Mapping by Chromosome Location
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Chromosome | Deletions | Duplications | Inversions | Insertions | Translocaitons
+-- | -- | -- | -- | -- | --
+AppSpring_1.0.0_Hap1_Chr01 | 3,729 | 19 | 23 | 3,158 | 646
+AppSpring_1.0.0_Hap1_Chr02 | 3,996 | 7 | 31 | 3,146 | 507
+AppSpring_1.0.0_Hap1_Chr03 | 3,403 | 12 | 32 | 2,671 | 307
+AppSpring_1.0.0_Hap1_Chr04 | 3,825 | 17 | 47 | 3,140 | 342
+AppSpring_1.0.0_Hap1_Chr05 | 3,808 | 10 | 29 | 3,078 | 294
+AppSpring_1.0.0_Hap1_Chr06 | 3,714 | 12 | 26 | 3,038 | 238
+AppSpring_1.0.0_Hap1_Chr07 | 3,095 | 20 | 33 | 2,381 | 197
+AppSpring_1.0.0_Hap1_Chr08 | 3,782 | 24 | 30 | 3,117 | 161
+AppSpring_1.0.0_Hap1_Chr09 | 3,349 | 13 | 19 | 2,573 | 84
+AppSpring_1.0.0_Hap1_Chr10 | 3,684 | 13 | 29 | 3,028 | 52
+AppSpring_1.0.0_Hap1_Chr11 | 4,771 | 27 | 35 | 4,064 | 0
+
+</body></html><!--EndFragment-->
+</body>
+</html>
