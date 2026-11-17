@@ -61,14 +61,14 @@ The one that bucked the trend was **Duplications**, which saw an decrease of 355
 
 
 
-SV type | Chromosome-9-only mapping | Whole-genome mapping, Chr9 calls only | Change
+**SV type** | **Chromosome-9-only mapping** | **Whole-genome mapping, Chr9 calls only** | **Change**
 -- | -- | -- | --
 Deletions | 15,608 | 3,349 | −12,259
 Duplications | 529 | 13 | −516
 Insertions | 13,754 | 2,573 | −11,181
 Inversions | 204 | 19 | −185
 Translocations | 0 | 84 | +84
-Total | 30,095 | 6,038 | −24,057
+**Total** | 30,095 | 6,038 | −24,057
 
 
 
