@@ -37,27 +37,7 @@ I think the biggest red flag was one of the first things I noticed. We mapped al
 
 > How many SV calls on chromosome 9 did we get in lab, and how many do you get on chromosome 9 when you map to the whole genome? Break the comparison down by SV type. How do you interpret the change?
 
-From the analysis in lab, we got a total of 30,095 SVs on Chromosome 9, but whenever we map against the full genome we get 77,886 SVs. This is in line with my previous thought; I expect that we would find more SVs when looking at the full genome compared to Chromosome 9 (we have more potential targets for our reads to map to with the genome rather than one chromosome, which can change the number and type of SVs we call). This is the trend for most of our SVs, including, `Deletions`, `Insertions`, `Inversions`, and `Translocations`, but is bucked for `Duplications`. 
-
-We found 25,548 more **Deletions** in the Whole Genome Mapping compared to Chromosome 9 Mapping. Changes in deletions are a bit weird for me to wrap my head around, but the way I am thinking about it know is like with grading. You can only miss a few points per question on a huge exam, but you can still lose a lot of points overall. So we probably had some reads that didn't map well or had to be broken up to map on Chromosome 9, but when the software had the full genome to examine it was able to find spots where they would map better and show that the had some deletions. The other thing that was weird for me was the jump between the two mappings, but if you take the total SV's into account, then they are a similar in proportion of SVs. 
-
-```r
-> 41156/77886  
-[1] 0.5284133
-> 15608/30095   
-[1] 0.5186244
-```
-
-We found 19,640 more **Insertions** in the Whole Genome Mapping compared to Chromosome 9 Mapping.
-
-
-We see an increase of **Inversions** by 130. This is pretty low, but inversions come with some major barriers to reproduction (i.e. homologous chromosomes not aligning during meiosis in heterozygous individuals for the inversion). Since these came from the same species and can likely still produce fertile offspring, this number generally makes sense to me. 
-
-
-Lastly, we had an increase of 2,828 **Translocations** from 0. This makes sense as you really can't look for translocations between chromosomes if you are only mapping to one. 
-
-The one that bucked the trend was **Duplications**, which saw an decrease of 355 between the two. I imagine that the read mapper could have mapped one read to a given locus on Chromosome 9, then treated other similar reads as duplications. Then when it had access to the full genome, it was able to map those similar looking reads to different regions which then changed their SV status. 
-
+We found a total of 30,095 SVs on Chromosome 9 in the lab, but when I mapped to the whole genome, we only found 6,038 SVs. Overall we found fewer SVs on Chromosome 9 when we mapped to the full genome. This makes sense as we gave the mapper more places to align reads to (so we should expect fewer reads overall), and since some of the reads mapped elsewhere, that likely changed what type of SV they were interpreted as.
 
 
 
