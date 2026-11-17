@@ -60,10 +60,16 @@ The one that bucked the trend was **Duplications**, which saw an decrease of 355
 
 
 
-| Analysis | Total | Deletions | Duplications | Insertions | Inversions | Translocations |
-|---|---|---|---|---|---|---|
-| Chromosome 9 Only | 30,095 | 15,608 | 529 | 13,754 | 204 | 0 |
-| Full Genome | 77,886 | 41,156 | 174 | 33,394 | 334 | 2,828 |
+
+SV type | Chromosome-9-only mapping | Whole-genome mapping, Chr9 calls only | Change
+-- | -- | -- | --
+Deletions | 15,608 | 3,349 | −12,259
+Duplications | 529 | 13 | −516
+Insertions | 13,754 | 2,573 | −11,181
+Inversions | 204 | 19 | −185
+Translocations | 0 | 84 | +84
+Total | 30,095 | 6,038 | −24,057
+
 
 
 > This result is surprising. We normally map long reads to a complete reference, but can you think of a situation where you would only have a partial reference? Would this level of mismapping lead you to an incorrect conclusion in that situation? There is no single right answer — give a well-reasoned perspective.
