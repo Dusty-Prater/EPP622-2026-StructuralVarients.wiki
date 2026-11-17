@@ -228,3 +228,16 @@ Length | Deletions | Duplications | Inversions | Insertions | Translocations | U
 100-1000bp | 9,570 | 8 | 103 | 8,405 | 0 | 0 |  
 1000-10000bp | 5,589 | 79 | 97 | 3,731 | 0 | 0 |  
 10000+bp | 1,779 | 87 | 134 | 144 | 0 | 0 |  
+
+### SV Length for Chromosome 9 Mapping
+
+
+Len | Del | Dup | Inv | INS | TRA | UNK
+-- | -- | -- | -- | -- | -- | --
+0-50bp | 3,892 | 0 | 3 | 3,836 | 0 | 0
+50-100bp  | 3,110 | 0 | 4 | 3,030 | 0 | 0
+100-1000bp | 5,529 | 104 | 57 | 4,115 | 0 | 0
+1000-10000bp | 2,411 | 338 | 73 | 2,712 | 0 | 0
+10000+bp | 666 | 87 | 67 | 61 | 0 | 0
+
+
