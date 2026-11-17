@@ -189,6 +189,8 @@ Stats from vcf file: `/lustre/isaac24/proj/UTK0505/dprater6/test_3/analysis/02_c
 
 ## Table of Output Comparisons
 
+This table came from the output of the `SURVIVOR` commands. 
+
 ### Total SV Counts by Mapping Type
 | **Mapping** | **Total** | **Deletions** | **Duplications** | **Insertions** | **Inversions** | **Translocations** |
 |---|---|---|---|---|---|---|
@@ -196,6 +198,8 @@ Stats from vcf file: `/lustre/isaac24/proj/UTK0505/dprater6/test_3/analysis/02_c
 | Full Genome Mapping | 77,886 | 41,156 | 174 | 33,394 | 334 | 2,828 |
 
 ### Total SV Counts for Whole Genome Mapping by Chromosome Location
+
+This table is from the `CherBrave3.vcf.stats.txt_CHR` file. 
 
 
 Chromosome | Deletions | Duplications | Inversions | Insertions | Translocaitons
@@ -212,3 +216,12 @@ AppSpring_1.0.0_Hap1_Chr09 | 3,349 | 13 | 19 | 2,573 | 84
 AppSpring_1.0.0_Hap1_Chr10 | 3,684 | 13 | 29 | 3,028 | 52
 AppSpring_1.0.0_Hap1_Chr11 | 4,771 | 27 | 35 | 4,064 | 0
 
+
+
+Length | Deletions | Duplications | Inversions | Insertions | Translocations | Unknown | 
+-- | -- | -- | -- | -- | -- | -- | 
+0-50bp | 14986 | 14986 | 0 | 0 | 12933 | 2828 | 0
+50-100bp | 9232 | 0 | 0 | 8181 | 0 | 0 |  
+100-1000bp | 9570 | 8 | 103 | 8405 | 0 | 0 |  
+1000-10000bp | 5589 | 79 | 97 | 3731 | 0 | 0 |  
+10000+bp | 1779 | 87 | 134 | 144 | 0 | 0 |  
