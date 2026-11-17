@@ -199,7 +199,7 @@ This table came from the output of the `SURVIVOR` commands.
 
 ### Total SV Counts for Whole Genome Mapping by Chromosome Location
 
-This table is from the `CherBrave3.vcf.stats.txt_CHR` file. 
+This table is from the `/lustre/isaac24/proj/UTK0505/dprater6/test_3/analysis/02_cutesv/CherBrave3.vcf.stats.txt_CHR` file. 
 
 
 Chromosome | Deletions | Duplications | Inversions | Insertions | Translocaitons
@@ -219,7 +219,7 @@ AppSpring_1.0.0_Hap1_Chr11 | 4,771 | 27 | 35 | 4,064 | 0
 
 ### SV Length for Whole Genome Mapping
 
-This table is from the `CherBrave3.vcf.stats.txt` file. 
+This table is from the `/lustre/isaac24/proj/UTK0505/dprater6/test_3/analysis/02_cutesv/CherBrave3.vcf.stats.txt` file. 
 
 Length | Deletions | Duplications | Inversions | Insertions | Translocations | Unknown | 
 -- | -- | -- | -- | -- | -- | -- | 
@@ -231,6 +231,7 @@ Length | Deletions | Duplications | Inversions | Insertions | Translocations | U
 
 ### SV Length for Chromosome 9 Mapping
 
+This table came from `/lustre/isaac24/proj/UTK0505/dprater6/module_3/03_cutesv/CherBrave3.vcf.stats.txt`.
 
 Len | Del | Dup | Inv | INS | TRA | UNK
 -- | -- | -- | -- | -- | -- | --
