@@ -197,9 +197,7 @@ Stats from vcf file: `/lustre/isaac24/proj/UTK0505/dprater6/test_3/analysis/02_c
 
 ### Total SV Counts for Whole Genome Mapping by Chromosome Location
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
+
 Chromosome | Deletions | Duplications | Inversions | Insertions | Translocaitons
 -- | -- | -- | -- | -- | --
 AppSpring_1.0.0_Hap1_Chr01 | 3,729 | 19 | 23 | 3,158 | 646
@@ -214,6 +212,3 @@ AppSpring_1.0.0_Hap1_Chr09 | 3,349 | 13 | 19 | 2,573 | 84
 AppSpring_1.0.0_Hap1_Chr10 | 3,684 | 13 | 29 | 3,028 | 52
 AppSpring_1.0.0_Hap1_Chr11 | 4,771 | 27 | 35 | 4,064 | 0
 
-</body></html><!--EndFragment-->
-</body>
-</html>
