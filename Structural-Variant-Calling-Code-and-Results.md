@@ -217,10 +217,13 @@ AppSpring_1.0.0_Hap1_Chr10 | 3,684 | 13 | 29 | 3,028 | 52
 AppSpring_1.0.0_Hap1_Chr11 | 4,771 | 27 | 35 | 4,064 | 0
 
 
+### SV Length for Whole Genome Mapping
+
+This table is from the `CherBrave3.vcf.stats.txt` file. 
 
 Length | Deletions | Duplications | Inversions | Insertions | Translocations | Unknown | 
 -- | -- | -- | -- | -- | -- | -- | 
-0-50bp | 14986 | 14986 | 0 | 0 | 12933 | 2828 | 0
+0-50bp | 14986 | 14986 | 0 | 0 | 12933 | 2828 | 
 50-100bp | 9232 | 0 | 0 | 8181 | 0 | 0 |  
 100-1000bp | 9570 | 8 | 103 | 8405 | 0 | 0 |  
 1000-10000bp | 5589 | 79 | 97 | 3731 | 0 | 0 |  
