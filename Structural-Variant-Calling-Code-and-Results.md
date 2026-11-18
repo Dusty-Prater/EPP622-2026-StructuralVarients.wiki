@@ -6,7 +6,8 @@
 
 <img width="384" height="216" alt="image" src="https://github.com/user-attachments/assets/78f06b2f-e9b5-4548-8141-43ff067f0b34" width="400" align="left" />
 
-Notey Notes
+The goal of this pipeline is to take PacBio Hifi Reads from the Cherokee Brave cultivar of *Cornus florida* and map them to the whole genome of the Appalachian Spring cultivar of the same species and identify any structural variants in the genome between the two. This species is diploid and has 11 chromosomes. We will then compare the counts of SVs from this analysis to a similar one in lab where we instead mapped only to chromosome 9.  
+
 
 <br clear="all">
 
