@@ -71,7 +71,7 @@ mkdir 01_minimap2 02_cutesv
 
 ## Conda Environments
 
-We will be using the following softwares in our conda environment. 
+We will be using the following softwares in our [conda environment](https://github.com/mestato/EPP622_2026/wiki/Long-Read-QC-and-mapping---with-slurm%21#project-set-up). 
 
 ```bash
 conda create -n svs minimap2 cutesv samtools
