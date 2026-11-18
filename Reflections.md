@@ -37,7 +37,7 @@ I think the biggest red flag was one of the first things I noticed. We mapped al
 
 > How many SV calls on chromosome 9 did we get in lab, and how many do you get on chromosome 9 when you map to the whole genome? Break the comparison down by SV type. How do you interpret the change?
 
-We found a total of 30,095 SVs on Chromosome 9 in the lab, but when I mapped to the whole genome, we only found 6,038 SVs. Overall we found fewer SVs on Chromosome 9 when we mapped to the full genome. Some reads previously placed on chromosome 9 may instead map elsewhere and that likely changed what type of SV they were interpreted as. 
+We found a total of 30,095 SVs on Chromosome 9 in the lab, but when I mapped to the whole genome, we only found 6,038 SVs. Overall we found fewer SVs on Chromosome 9 when we mapped to the full genome. Some reads previously placed on chromosome 9 may instead map elsewhere and that likely changed what type of SV they were interpreted as. In addition to comparing the amount of SVs between the mappings, I tried making a little visual of what I think is happening below, as I am still wrapping my mind around it.  
 
 **Translocations** are the easiest to explain, and they also buck the trend as we found 84 more translocations when mapping to the whole genome. By definition, translocations involve moving pieces of DNA between chromosomes. Since our whole genome mapping has more than just chromosome 9, we were able to find more instances of translocations. 
 
@@ -51,7 +51,7 @@ We found a total of 30,095 SVs on Chromosome 9 in the lab, but when I mapped to 
 <img width="322" height="120" alt="image" src="https://github.com/user-attachments/assets/9a140c6f-c236-4e13-ab8d-8dd2cbbee92e" />
 
 
-**Insertions** and **Deletions** describe presence and absence of DNA segments within a chromosome relative to a reference sequence. We see a decrease of 12,259 Deletions and 11,181 Insertions. What I think happened here is that reads that had some reads were mapped to specific loci on Chromosome 9, based off of rough similarity at certain points along the read, and then cuteSV recorded instances of presence and absence within those reads. I tried making a little visual of what I think is happening below, as I am still wrapping my mind around it. However, whenever the read was mapped to its right location, that caused the number of InDels on Chromosome 9 to decrease.
+**Insertions** and **Deletions** describe presence and absence of DNA segments within a chromosome relative to a reference sequence. We see a decrease of 12,259 Deletions and 11,181 Insertions. What I think happened here is that reads that had some reads were mapped to specific loci on Chromosome 9, based off of rough similarity at certain points along the read, and then cuteSV recorded instances of presence and absence within those reads. However, whenever the read was mapped to its right location, that caused the number of InDels on Chromosome 9 to decrease.
 
 <img width="324" height="276" alt="image" src="https://github.com/user-attachments/assets/02668ffa-6b7d-4afe-8d18-d145dec73de3" />
 
