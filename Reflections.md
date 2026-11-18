@@ -39,7 +39,7 @@ I think the biggest red flag was one of the first things I noticed. We mapped al
 
 We found a total of 30,095 SVs on Chromosome 9 in the lab, but when I mapped to the whole genome, we only found 6,038 SVs. Overall we found fewer SVs on Chromosome 9 when we mapped to the full genome. Some reads previously placed on chromosome 9 may instead map elsewhere and that likely changed what type of SV they were interpreted as. In addition to comparing the amount of SVs between the mappings, I tried making a little visual of what I think is happening below, as I am still wrapping my mind around it.  
 
-**Translocations** are the easiest to explain, and they also buck the trend as we found 84 more translocations when mapping to the whole genome. By definition, translocations involve moving pieces of DNA between chromosomes. Since our whole genome mapping has more than just chromosome 9, we were able to find more instances of translocations. 
+**Translocations** are the easiest to explain, and they also buck the trend, as we found 84 more translocations when mapping to the whole genome. By definition, translocations involve moving pieces of DNA between chromosomes. Since our whole genome mapping has more than just chromosome 9, we were able to find more instances of translocations. 
 
 **Duplications** decreased from 529 to 13. Some of these reads map have mapped to a locus on Chromosome 9 but had an extra bit of DNA included relative to the reference, which gave the illusion of their being many copies of a segment of DNA in this region relative to the reference. But there was actually a better fitting locus position elsewhere in the genome, so those duplications on chromosome 9 decreased. 
 
