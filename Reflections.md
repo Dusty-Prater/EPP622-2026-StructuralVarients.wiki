@@ -46,12 +46,12 @@ We found a total of 30,095 SVs on Chromosome 9 in the lab, but when I mapped to 
 <img width="358" height="143" alt="image" src="https://github.com/user-attachments/assets/e6d56169-bde0-41cf-865d-734b19e610da" />
 
 
-**Inversions** decreased the least out of all SV types with a decrease of 185 between the two mappings, but got rid of ~90% of reported inversions. I think the mapper may have incorrectly mapped reads in opposing orientations on chromosome, which then made it appear like there were more inversions than there actual were. 
+**Inversions** decreased the least out of all SV types with a decrease of 185 between the two mappings, but got rid of ~90% of reported inversions. I think the mapper may have incorrectly mapped reads that had segments of DNA in opposing orientations relative to chromosome 9's reference, which then made it appear like there were more inversions than there actual were. 
 
 <img width="322" height="120" alt="image" src="https://github.com/user-attachments/assets/9a140c6f-c236-4e13-ab8d-8dd2cbbee92e" />
 
 
-**Insertions** and **Deletions** describe presence and absence of DNA segments within a chromosome relative to a reference sequence. We see a decrease of 12,259 Deletions and 11,181 Insertions. What I think happened here is that reads that had some reads were mapped to specific loci on Chromosome 9, based off of rough similarity at certain points along the read, and then cuteSV recorded instances of presence and absence within those reads. I tried making a little visual of what I think is happening below. However, whenever the read was mapped to its right location, that caused the number of InDels on Chromosome 9 to decrease.
+**Insertions** and **Deletions** describe presence and absence of DNA segments within a chromosome relative to a reference sequence. We see a decrease of 12,259 Deletions and 11,181 Insertions. What I think happened here is that reads that had some reads were mapped to specific loci on Chromosome 9, based off of rough similarity at certain points along the read, and then cuteSV recorded instances of presence and absence within those reads. I tried making a little visual of what I think is happening below, as I am still wrapping my mind around it. However, whenever the read was mapped to its right location, that caused the number of InDels on Chromosome 9 to decrease.
 
 <img width="324" height="276" alt="image" src="https://github.com/user-attachments/assets/02668ffa-6b7d-4afe-8d18-d145dec73de3" />
 
