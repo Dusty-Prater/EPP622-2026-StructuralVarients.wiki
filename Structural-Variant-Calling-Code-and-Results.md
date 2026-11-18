@@ -124,8 +124,7 @@ do
   samtools coverage $SAMPLE.bam > $SAMPLE.coverage.txt
 done
 ```
-
-Once that runs (it took me about 4 hrs), we get the following files. 
+We can run this script using `sbatch minimap2_full_genome.sh`. Once that runs (it took me about 4 hrs), we get the following files. 
 
 ```bash
 CherBrave3.fq.gz.bam      CherBrave3.fq.gz.coverage.txt  minimap2_full_genome.sh
@@ -134,7 +133,7 @@ CherBrave3.fq.gz.bam.bai  CherBrave3.fq.gz.stats.txt     slurm-6572681.out
 
 
 ## cuteSV 
-Now that we have a bam file of our mapped reads, we can run cuteSV to find our structural variants. Let's create a slurm script with `nano cute_sv_full_genome.sh`. Here is what I ran. 
+Now that we have a bam file of our mapped reads, we can run cuteSV to find our structural variants. Let's `cd 02_cutesv/` and then create a slurm script with `nano cute_sv_full_genome.sh`. Here is what I ran. 
 
 ```bash
 #!/bin/bash
@@ -179,7 +178,19 @@ do
 done
 ```
 
-Now we want to get some stats using SURVIVOR. I ran the following command `SURVIVOR stats CherBrave3.fq.gz.vcf -1 -1 -1 CherBrave3.vcf.stats.txt`. 
+Again we can just use the `sbatch` command to run this script. Once that runs, we want to get some stats using SURVIVOR. I ran the following command `SURVIVOR stats CherBrave3.fq.gz.vcf -1 -1 -1 CherBrave3.vcf.stats.txt` on the command line within this folder. When it is complete, we should have the following files.  Note, your slurm output will be named something different but the main things we want here are the vcf file and the stats files. 
+
+```bash
+CherBrave3.fq.gz.vcf      CherBrave3.vcf.stats.txt      CherBrave3.vcf.stats.txtsupport  slurm-6575959.out
+CherBrave3.fq.gz_workdir  CherBrave3.vcf.stats.txt_CHR  cute_sv_full_genome.sh           slurm-6576056.out
+```
+
+
+## Comparison
+
+Part of this assignment is to compare these results to what we did in lab ([mapping to chromosome 9](https://github.com/mestato/EPP622_2026/wiki/Long-Read-QC-and-mapping---with-slurm%21) and then [running cuteSv and Surivor](https://github.com/mestato/EPP622_2026/wiki/Long-Read-SV-calling-and-JBrowse-viewing)). For this I did some split terminals in VSCode and kept my current dirctory for the exam opened and the other was opened for `/lustre/isaac24/proj/UTK0505/dprater6/module_3`. I then grabbed relevant files for both analysis and made comparison tables.
+
+
 
 # Results 
 
@@ -242,4 +253,39 @@ Len | Del | Dup | Inv | INS | TRA | UNK
 1000-10000bp | 2,411 | 338 | 73 | 2,712 | 0 | 0
 10000+bp | 666 | 87 | 67 | 61 | 0 | 0
 
+# Final Directory Structure
 
+Using the `tree` command from our working directory: `/lustre/isaac24/proj/UTK0505/dprater6/test_3`. 
+
+
+```bash
+.
+├── analysis
+│   ├── 01_minimap2
+│   │   ├── CherBrave3.fq.gz.bam
+│   │   ├── CherBrave3.fq.gz.bam.bai
+│   │   ├── CherBrave3.fq.gz.coverage.txt
+│   │   ├── CherBrave3.fq.gz.stats.txt
+│   │   ├── minimap2_full_genome.sh
+│   │   └── slurm-6572681.out
+│   └── 02_cutesv
+│       ├── CherBrave3.fq.gz.vcf
+│       ├── CherBrave3.fq.gz_workdir
+│       ├── CherBrave3.vcf.stats.txt
+│       ├── CherBrave3.vcf.stats.txt_CHR
+│       ├── CherBrave3.vcf.stats.txtsupport
+│       ├── cute_sv_full_genome.sh
+│       ├── slurm-6575959.out
+│       └── slurm-6576056.out
+└── raw_data
+    ├── raw_reads
+    │   ├── CherBrave3.fq.gz -> /lustre/isaac24/proj/UTK0505/module3_data/CherBrave3.fq.gz
+    │   └── link_data.sh
+    └── reference_files
+        ├── AppSpring_1.0.0_Hap1.Chr.fasta -> /lustre/isaac24/proj/UTK0505/module3_data/reference_genome/AppSpring_1.0.0_Hap1.Chr.fasta
+        ├── AppSpring_1.0.0_Hap1.Chr.fasta.fai -> /lustre/isaac24/proj/UTK0505/module3_data/reference_genome/AppSpring_1.0.0_Hap1.Chr.fasta.fai
+        ├── AppSpring_1.0.0_Hap1.Chr.genes.gff3 -> /lustre/isaac24/proj/UTK0505/module3_data/reference_genome/AppSpring_1.0.0_Hap1.Chr.genes.gff3
+        ├── AppSpring_1.0.0_Hap1.Chr.mmi -> /lustre/isaac24/proj/UTK0505/module3_data/reference_genome/AppSpring_1.0.0_Hap1.Chr.mmi
+        ├── AppSpring_1.0.0_Hap1.Chr.repeats.gff3 -> /lustre/isaac24/proj/UTK0505/module3_data/reference_genome/AppSpring_1.0.0_Hap1.Chr.repeats.gff3
+        └── link_data.sh
+```
