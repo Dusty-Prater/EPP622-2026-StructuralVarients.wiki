@@ -6,6 +6,7 @@ This documents my Test 3 Code, Results, and Analysis. Here is a breakdown of the
 
 * **[Reflections](https://github.com/Dusty-Prater/EPP622-2026-StructuralVarients/wiki/Reflections)**: This  is where I answer the reflection questions about the analysis live. 
 
-<img width="383" height="256" alt="4913955758_ef005bef31_o" src="https://github.com/user-attachments/assets/16f1fd45-b6db-4fb1-b5c9-1929e798a34b" />
+
+<img width="383" height="256" alt="4913955758_ef005bef31_o" src="https://github.com/user-attachments/assets/16f1fd45-b6db-4fb1-b5c9-1929e798a34b" width="400" align="left" />
 
 
