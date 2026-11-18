@@ -81,7 +81,7 @@ conda activate svs
 
 ## Minimap2
 
-Here is the script I made from `nano minimap2_full_genome.sh`
+Okay let's `cd` into our `01_minimap2/` folder and make our script to map our reads to the whole genome. Here is the script I made from `nano minimap2_full_genome.sh`
 
 ```bash
 #!/bin/bash
